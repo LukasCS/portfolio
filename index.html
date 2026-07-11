@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lukas Brkovic Leighton — Software Engineer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Lukas Brkovic Leighton — software engineer. Solo builder of AetherSeed, an AI-native 3D web MMORPG: authoritative multiplayer server, WebGPU client, and an LLM content pipeline where player wishes become validated game content.">
+<style>
+  :root{
+    --bg:#0d1117; --panel:#161d27; --line:#232d3b;
+    --text:#dbe4ee; --dim:#8b98a8; --acc:#ffd23e; --acc2:#5cc8ff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--text);font:16px/1.65 system-ui,"Segoe UI",sans-serif}
+  a{color:var(--acc2);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:980px;margin:0 auto;padding:0 22px}
+  header{padding:88px 0 60px;border-bottom:1px solid var(--line);
+    background:radial-gradient(ellipse 80% 60% at 50% -10%, #1a2636 0%, var(--bg) 70%)}
+  h1{font-size:clamp(30px,5.5vw,46px);letter-spacing:-0.5px}
+  .role{color:var(--acc);font-weight:700;font-size:18px;margin-top:6px}
+  .meta{color:var(--dim);margin-top:10px}
+  .hook{margin-top:22px;font-size:19px;max-width:46em}
+  .links{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-block;padding:10px 18px;border-radius:10px;font-weight:700;font-size:15px;
+    border:1px solid var(--line);background:var(--panel);color:var(--text)}
+  .btn:hover{border-color:var(--acc2);text-decoration:none}
+  .btn.primary{background:var(--acc);color:#1a1200;border-color:var(--acc)}
+  section{padding:60px 0;border-bottom:1px solid var(--line)}
+  h2{font-size:26px;margin-bottom:8px}
+  h2 .tag{font-size:13px;color:var(--acc);vertical-align:middle;margin-left:10px;
+    border:1px solid #4a3d10;border-radius:99px;padding:2px 10px;background:#241d06}
+  .sub{color:var(--dim);margin-bottom:28px;max-width:52em}
+  .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin:24px 0}
+  .shots figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .shots img{width:100%;display:block;aspect-ratio:16/10;object-fit:cover}
+  .shots figcaption{padding:8px 12px;font-size:13px;color:var(--dim)}
+  .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px;margin-top:22px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 18px 16px}
+  .card h3{font-size:16px;margin-bottom:6px}
+  .card p{font-size:14.5px;color:var(--dim)}
+  .arch{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;
+    font:13px/1.7 ui-monospace,Consolas,monospace;color:#a8c0d8;overflow-x:auto;white-space:pre;margin-top:22px}
+  .facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+  .facts span{background:#1a2330;border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:13.5px}
+  .facts b{color:var(--acc)}
+  ul.deep{margin:16px 0 0 20px;max-width:56em}
+  ul.deep li{margin-bottom:12px}
+  ul.deep b{color:var(--text)}
+  ul.deep{color:var(--dim)}
+  footer{padding:44px 0 64px;color:var(--dim);font-size:14px}
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media(max-width:640px){.duo{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>Lukas Brkovic Leighton</h1>
+    <div class="role">Software Engineer — AI-native systems &amp; realtime 3D</div>
+    <div class="meta">B.S. Computer Science, SNHU · Aug 2026 &nbsp;·&nbsp; Chile 🇨🇱 &nbsp;·&nbsp; Spanish (native) / English (fluent)</div>
+    <p class="hook">I build ambitious software solo by pairing systems engineering with AI tooling —
+      most visibly <b>AetherSeed</b>: a live, playable 3D MMORPG for the browser with an authoritative
+      multiplayer server, a WebGPU renderer, and an LLM pipeline where players' wishes become
+      validated game content in real time.</p>
+    <div class="links">
+      <a class="btn primary" href="https://aetherseed.duckdns.org/play" target="_blank">▶ Play AetherSeed</a>
+      <a class="btn" href="https://lukascs.github.io/carabao-universe/" target="_blank">🐃 Play Carabao Universe</a>
+      <a class="btn" href="cv.html">📄 CV</a>
+      <a class="btn" href="https://github.com/LukasCS" target="_blank">GitHub</a>
+    </div>
+  </div>
+</header>
+
+<section id="aetherseed">
+  <div class="wrap">
+    <h2>AetherSeed <span class="tag">flagship · live</span></h2>
+    <p class="sub">An AI-native action MMORPG that runs in any browser — desktop or phone, one shared world.
+      Tibia-style progression, Gunz-style movement (dashes, wall-jumps, air juggles), and a content
+      pipeline where <b>AI generates data, never code</b>: every generated creature, item, spell, and
+      map area passes schema validation and power budgets before it can exist.</p>
+
+    <div class="shots">
+      <figure><img src="img/hero-skytube.png" alt="The glass launch tube to the Skylands arcs over the Dawnmere coast"><figcaption>The launch tube to the Skylands, over Dawnmere's coast</figcaption></figure>
+      <figure><img src="img/plaza-dusk.png" alt="Town plaza at dusk with lantern light and NPCs"><figcaption>Town plaza at dusk — every NPC has an LLM mind with persistent memories</figcaption></figure>
+      <figure><img src="img/bay-castle.png" alt="Castle of Dawnmere across the bay"><figcaption>The Castle of Dawnmere across the bay</figcaption></figure>
+    </div>
+
+    <div class="facts">
+      <span><b>946</b> creatures</span>
+      <span><b>5-city</b> continent + island zones</span>
+      <span><b>4</b> key-sealed boss arenas</span>
+      <span><b>30 Hz</b> authoritative server, client prediction</span>
+      <span><b>WebGPU</b> renderer (WebGL2 fallback)</span>
+      <span>voice-driven NPC conversations</span>
+      <span>proximity voice chat (WebRTC)</span>
+      <span>phones &amp; desktop, same world</span>
+    </div>
+
+    <div class="arch">┌──────────────────────────── monorepo ────────────────────────────┐
+│ shared/          deterministic sim: movement, combat math,       │
+│                  terrain heightfield — identical on client+server │
+│ server/          Node + WebSocket, authoritative @30Hz, MongoDB   │
+│ client/          Three.js WebGPU, prediction + snapshot blending  │
+│ content-kernel/  schema validation + power budgets for ALL content│
+│ genesis/         the wish pipeline: LLM → validate → retry → forge│
+│ tools/           7 editors/verifiers (Electron, headless Blender) │
+└───────────────────────────────────────────────────────────────────┘</div>
+  </div>
+</section>
+
+<section id="ai">
+  <div class="wrap">
+    <h2>The AI systems <span class="tag">applied LLM engineering</span></h2>
+    <p class="sub">The part I care most about: production LLM systems with hard guarantees, running live.</p>
+    <ul class="deep">
+      <li><b>Genesis wish pipeline.</b> Players type <code>/wish</code> and an LLM drafts game content as JSON.
+        Every draft passes schema validation and rarity-scaled power budgets; validator errors are fed back for
+        one corrective retry, and a deterministic offline "forge" guarantees a spent wish always produces a
+        valid artifact — even fully offline. Provider chain degrades gracefully (HF router → Anthropic → forge).</li>
+      <li><b>Text-to-3D true forms.</b> Wished monsters get bespoke bodies: concept image (FLUX.1-schnell) →
+        image-to-3D (TRELLIS) → optimized GLB, hot-swapped into the running world and persisted to MongoDB
+        so generated content survives ephemeral hosting.</li>
+      <li><b>NPC minds with memory.</b> Every NPC converses via LLM (typed or by voice — speech recognition in,
+        TTS out), with persistent per-NPC memories. A world-event "Director" synthesizes gossip from real player
+        deeds (boss kills, market swings), so NPCs talk about what actually happened on the server.</li>
+      <li><b>The Demiurge.</b> An autonomous meta-agent that counterbalances the player economy: ecosystem
+        wardens, market shocks, biome corruption — LLM-directed through a schema-validated verb safelist.
+        The model steers the world; it can never execute code.</li>
+      <li><b>AI-verifiable development.</b> The game ships with its own "eyes": a headless verification kit
+        (protocol smoke tests, screenshot capture, GLB inspection) so both humans and AI agents can prove
+        changes work before deploy.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="tools">
+  <div class="wrap">
+    <h2>Tools I built for it</h2>
+    <p class="sub">A game this size needed its own tooling — all built solo alongside the game.</p>
+    <div class="cols">
+      <div class="card"><h3>🗺 Map Editor</h3><p>Remere-style 3D world painter — terrain brushes, stamp monsters/NPCs/chests, region copy-paste. Electron.</p></div>
+      <div class="card"><h3>🧍 Model Editor</h3><p>Mannequin tool: equip items on bones, vertex-paint models, export equipment fits.</p></div>
+      <div class="card"><h3>📜 Quest Editor</h3><p>Schema-validated form builder — quests ship as data, validated like everything else.</p></div>
+      <div class="card"><h3>⚒ Asset Forge</h3><p>Text prompt → concept image → 3D model → registered game asset, in one flow.</p></div>
+      <div class="card"><h3>🦴 Creature Animator</h3><p>Any static 3D model → rigged skeleton + idle/walk clips via headless Blender.</p></div>
+      <div class="card"><h3>✅ GameVerifier</h3><p>One-click verification: boots the server, runs 16 protocol assertions, captures screenshots.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="carabao">
+  <div class="wrap">
+    <h2>Carabao Universe <span class="tag">live · for joy</span></h2>
+    <p class="sub">The other end of my range: a complete, polished HTML5 game — five stages, cinematics,
+      progression, synthesized music, touch controls — shipped in a day. A love letter to the Philippines
+      (my wife is Filipina): feed carabaos, climb coconut palms, and ride a flying carabao from the
+      jungle to the stars. Zero dependencies, one file.</p>
+    <div class="duo shots">
+      <figure><img src="img/carabao-chile.png" alt="Riding the flying carabao over the Atacama desert"><figcaption>The Atacama stage, on a flying carabao</figcaption></figure>
+      <figure><img src="img/carabao-universe.png" alt="Universe level — space with rainbow nebula"><figcaption>Universe Level — the final stage</figcaption></figure>
+    </div>
+    <a class="btn" href="https://lukascs.github.io/carabao-universe/" target="_blank">🐃 Play it</a>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <p class="sub" style="margin-bottom:0">I'm Chilean, based in Chile, married to a Filipina I met on the
+      other side of the world — which explains the carabaos. I finish my B.S. in Computer Science in
+      August 2026 and I'm preparing for a U.S. masters in AI. I like building things that are slightly
+      too ambitious for one person, then building the tools that make them possible anyway.</p>
+    <div class="links" style="margin-top:24px">
+      <a class="btn" href="mailto:lukas.brkovicleighton@snhu.edu">✉ Email</a>
+      <a class="btn" href="https://github.com/LukasCS" target="_blank">GitHub</a>
+      <a class="btn" href="cv.html">📄 CV</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Lukas Brkovic Leighton — Bachelor of Science in Computer Science · built with an AI pair, verified by hand.</div>
+</footer>
+
+</body>
+</html>
